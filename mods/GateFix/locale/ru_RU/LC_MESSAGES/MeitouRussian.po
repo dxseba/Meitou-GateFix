@@ -1,0 +1,52 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Enabled"
+msgstr "Включено"
+
+msgid "Master switch: off leaves gates to the game."
+msgstr "Выключатель Master: Off Leaves Gates to the Game."
+
+msgid "Auto close"
+msgstr "Закрывать автоматически"
+
+msgid "Close a gate the mod opened once everyone is through. Off leaves it open."
+msgstr "Закройте ворота, мод открылся, как только все закончили. Офф оставляет его открытым."
+
+msgid "Close radius"
+msgstr "Радиус закрытия"
+
+msgid "The gate does not close while one of its faction is this close. Guards posted at the gate keep it open."
+msgstr "Ворота не закрываются, в то время как одна из их фракций находится так близко. Охранники, размещенные у ворот, держат его открытым."
+
+msgid "Close delay (s)"
+msgstr "Задержка закрытия (с)"
+
+msgid "Game seconds the area must stay clear before the gate closes."
+msgstr "В игровые секунды зона должна оставаться чистой до закрытия ворот."
+
+msgid "Close grace (s)"
+msgstr "Близкая благодать (s)"
+
+msgid "The gate stays open at least this long after the last one passes (game seconds)."
+msgstr "Ворота остаются открытыми, по крайней мере, так долго после последнего прохода (игровые секунды)."
+
+msgid "Give up after (s)"
+msgstr "Сдаться после (s)"
+
+msgid "A gate that could not close in this many game seconds is left open."
+msgstr "Ворота, которые не могли закрыться в течение многих игровых секунд, остаются открытыми."
+
+msgid "Respect locked gates"
+msgstr "Уважение закрытых ворот"
+
+msgid "Leave locked gates alone; only closed, unlocked ones are opened and closed again."
+msgstr "Оставьте закрытые ворота в покое; только закрытые, незапертые открываются и снова закрываются."
+
+msgid "Debug log"
+msgstr "Лог отладчика"
+
+msgid "Write each gate the mod opens and closes to the mod log."
+msgstr "Записывайте каждый вентиль, который открывается и закрывается к журналу модов."

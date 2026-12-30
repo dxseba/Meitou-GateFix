@@ -15,6 +15,7 @@ public sealed class GateFixMod : IMod
 
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         context.AddSettings(Settings);
         context.AddSystem("gates", _ => new GateSystem(Settings, context.Log), SystemAnchor.Before(StandardParts.Movement));
         context.Log("GateFix initialized");
